@@ -1,0 +1,688 @@
+{
+  "id": "36af1807-cc52-499a-b42d-cf8595631fd4",
+  "name": "Domiz",
+  "issues": {
+    "nodes": [
+      {
+        "id": "15a0cd91-b3ca-47eb-ba0a-256cd170b25b",
+        "identifier": "ECM-47",
+        "title": "✅ Phase 1 MVP - Formularze lead generation",
+        "description": "Formularz kontaktowy dla ofert (PropertyInquiryForm) z walidacją i obsługą błędów",
+        "priority": 1,
+        "state": {
+          "name": "Backlog",
+          "type": "backlog"
+        },
+        "assignee": null,
+        "labels": {
+          "nodes": []
+        },
+        "createdAt": "2025-12-14T16:58:21.442Z",
+        "updatedAt": "2025-12-14T16:58:21.442Z"
+      },
+      {
+        "id": "09192e57-b5ed-4513-9281-ab3cdfc39e97",
+        "identifier": "ECM-46",
+        "title": "✅ Phase 1 MVP - Panel administracyjny",
+        "description": "Podstawowy panel /admin do zarządzania ofertami (CRUD operacje)",
+        "priority": 1,
+        "state": {
+          "name": "Backlog",
+          "type": "backlog"
+        },
+        "assignee": null,
+        "labels": {
+          "nodes": []
+        },
+        "createdAt": "2025-12-14T16:58:20.815Z",
+        "updatedAt": "2025-12-14T16:58:20.815Z"
+      },
+      {
+        "id": "d3cb37c5-701b-4416-8dfe-8d8054ab8d05",
+        "identifier": "ECM-45",
+        "title": "✅ Phase 1 MVP - API Routes",
+        "description": "Utworzono API endpoints: GET/POST /api/properties, GET/PUT/DELETE /api/properties/\\[id\\], POST /api/leads",
+        "priority": 1,
+        "state": {
+          "name": "Backlog",
+          "type": "backlog"
+        },
+        "assignee": null,
+        "labels": {
+          "nodes": []
+        },
+        "createdAt": "2025-12-14T16:58:20.182Z",
+        "updatedAt": "2025-12-14T16:58:20.182Z"
+      },
+      {
+        "id": "7092095e-1ff7-481f-bee4-0a5f7f9a8ae2",
+        "identifier": "ECM-44",
+        "title": "✅ Phase 1 MVP - Szczegóły oferty",
+        "description": "Strona /oferty/\\[id\\] z galerią zdjęć, parametrami technicznymi, lokalizacją, formularzem kontaktowym",
+        "priority": 1,
+        "state": {
+          "name": "Backlog",
+          "type": "backlog"
+        },
+        "assignee": null,
+        "labels": {
+          "nodes": []
+        },
+        "createdAt": "2025-12-14T16:58:19.543Z",
+        "updatedAt": "2025-12-14T16:58:19.543Z"
+      },
+      {
+        "id": "3ca9ae7b-9e96-4736-acff-2ddd48a45392",
+        "identifier": "ECM-43",
+        "title": "✅ Phase 1 MVP - Lista ofert",
+        "description": "Strona /oferty z filtrowaniem po lokalizacji, cenie, powierzchni, liczbie pokoi, typie nieruchomości",
+        "priority": 1,
+        "state": {
+          "name": "Backlog",
+          "type": "backlog"
+        },
+        "assignee": null,
+        "labels": {
+          "nodes": []
+        },
+        "createdAt": "2025-12-14T16:58:18.898Z",
+        "updatedAt": "2025-12-14T16:58:18.898Z"
+      },
+      {
+        "id": "019ef03a-aadf-4910-93ea-b9822a6b20fc",
+        "identifier": "ECM-42",
+        "title": "✅ Phase 1 MVP - Strona główna",
+        "description": "Zaimplementowano stronę główną z sekcjami: hero search, wyróżnione oferty, kategorie, statystyki, CTA",
+        "priority": 1,
+        "state": {
+          "name": "Backlog",
+          "type": "backlog"
+        },
+        "assignee": null,
+        "labels": {
+          "nodes": []
+        },
+        "createdAt": "2025-12-14T16:58:18.251Z",
+        "updatedAt": "2025-12-14T16:58:18.251Z"
+      },
+      {
+        "id": "e637699d-4f6d-403e-9424-2f9a7fb27f36",
+        "identifier": "ECM-41",
+        "title": "✅ Phase 1 MVP - Komponenty UI",
+        "description": "Utworzono komponenty: Button, Input, Card, Header, Footer, PropertyCard",
+        "priority": 1,
+        "state": {
+          "name": "Backlog",
+          "type": "backlog"
+        },
+        "assignee": null,
+        "labels": {
+          "nodes": []
+        },
+        "createdAt": "2025-12-14T16:58:17.617Z",
+        "updatedAt": "2025-12-14T16:58:17.617Z"
+      },
+      {
+        "id": "c2dd6e96-14fb-461e-8229-0272ddf2a218",
+        "identifier": "ECM-40",
+        "title": "✅ Phase 1 MVP - System designu (Style Guide)",
+        "description": "Skonfigurowano Tailwind CSS z custom design tokens zgodnie z wytycznymi z Miro (kolory, typografia, spacing, border radius)",
+        "priority": 1,
+        "state": {
+          "name": "Backlog",
+          "type": "backlog"
+        },
+        "assignee": null,
+        "labels": {
+          "nodes": []
+        },
+        "createdAt": "2025-12-14T16:58:16.991Z",
+        "updatedAt": "2025-12-14T16:58:16.991Z"
+      },
+      {
+        "id": "f9bdbd4f-4f18-4ca1-86cd-9b94be5b8e0e",
+        "identifier": "ECM-39",
+        "title": "✅ Phase 1 MVP - Schemat bazy danych",
+        "description": "Utworzono pełny schemat Prisma z modelami: User, Property, Image, Lead, Favorite, SavedSearch, Agent, VirtualTour, Document, ValuationRequest",
+        "priority": 1,
+        "state": {
+          "name": "Backlog",
+          "type": "backlog"
+        },
+        "assignee": null,
+        "labels": {
+          "nodes": []
+        },
+        "createdAt": "2025-12-14T16:58:16.348Z",
+        "updatedAt": "2025-12-14T16:58:16.348Z"
+      },
+      {
+        "id": "1493ebcd-1b0c-4671-99e1-a745e4198450",
+        "identifier": "ECM-38",
+        "title": "✅ Phase 1 MVP - Konfiguracja projektu",
+        "description": "Zainicjalizowano projekt Next.js 14 z TypeScript, Tailwind CSS, Prisma i wszystkimi zależnościami",
+        "priority": 1,
+        "state": {
+          "name": "Backlog",
+          "type": "backlog"
+        },
+        "assignee": null,
+        "labels": {
+          "nodes": []
+        },
+        "createdAt": "2025-12-14T16:58:15.705Z",
+        "updatedAt": "2025-12-14T16:58:15.705Z"
+      },
+      {
+        "id": "023fde66-bb56-4852-b906-ddc43985a74a",
+        "identifier": "ECM-37",
+        "title": "🔧 Improvement - Environment variables validation",
+        "description": "Dodanie walidacji zmiennych środowiskowych przy starcie aplikacji",
+        "priority": 2,
+        "state": {
+          "name": "Backlog",
+          "type": "backlog"
+        },
+        "assignee": null,
+        "labels": {
+          "nodes": []
+        },
+        "createdAt": "2025-12-14T16:32:11.532Z",
+        "updatedAt": "2025-12-14T16:32:11.532Z"
+      },
+      {
+        "id": "aa17359f-9c0c-4398-9748-158f3fca9125",
+        "identifier": "ECM-36",
+        "title": "🔧 Improvement - Seed data",
+        "description": "Utworzenie skryptu seed do wypełnienia bazy przykładowymi danymi (użytkownicy, oferty, agenci)",
+        "priority": 3,
+        "state": {
+          "name": "Backlog",
+          "type": "backlog"
+        },
+        "assignee": null,
+        "labels": {
+          "nodes": []
+        },
+        "createdAt": "2025-12-14T16:32:10.891Z",
+        "updatedAt": "2025-12-14T16:32:10.891Z"
+      },
+      {
+        "id": "b92f087d-4ceb-46e7-99e4-1924cf327631",
+        "identifier": "ECM-35",
+        "title": "🐛 Bugfix - Walidacja formularzy",
+        "description": "Dodanie walidacji po stronie serwera dla wszystkich formularzy (Zod schemas)",
+        "priority": 1,
+        "state": {
+          "name": "Backlog",
+          "type": "backlog"
+        },
+        "assignee": null,
+        "labels": {
+          "nodes": []
+        },
+        "createdAt": "2025-12-14T16:32:10.255Z",
+        "updatedAt": "2025-12-14T16:32:10.255Z"
+      },
+      {
+        "id": "ef1020d9-2bf4-4961-87ae-2cec6f18cd7d",
+        "identifier": "ECM-34",
+        "title": "🐛 Bugfix - Obsługa błędów bazy danych",
+        "description": "Dodanie proper error handling gdy baza danych nie jest dostępna, graceful degradation",
+        "priority": 1,
+        "state": {
+          "name": "Backlog",
+          "type": "backlog"
+        },
+        "assignee": null,
+        "labels": {
+          "nodes": []
+        },
+        "createdAt": "2025-12-14T16:32:09.610Z",
+        "updatedAt": "2025-12-14T16:32:09.610Z"
+      },
+      {
+        "id": "221b8db5-cbb0-4ea5-b9f3-7ff973f1427f",
+        "identifier": "ECM-33",
+        "title": "🧪 Phase 2 - Testy",
+        "description": "Unit tests (Jest), integration tests, E2E tests (Playwright) dla krytycznych scenariuszy",
+        "priority": 2,
+        "state": {
+          "name": "Backlog",
+          "type": "backlog"
+        },
+        "assignee": null,
+        "labels": {
+          "nodes": []
+        },
+        "createdAt": "2025-12-14T16:32:08.988Z",
+        "updatedAt": "2025-12-14T16:32:08.988Z"
+      },
+      {
+        "id": "b808fd4a-2537-4249-8ebe-d02b3a9a7548",
+        "identifier": "ECM-32",
+        "title": "⚡ Phase 2 - Optymalizacja wydajności",
+        "description": "Redis caching, lazy loading, code splitting, image optimization, CDN, database query optimization",
+        "priority": 2,
+        "state": {
+          "name": "Backlog",
+          "type": "backlog"
+        },
+        "assignee": null,
+        "labels": {
+          "nodes": []
+        },
+        "createdAt": "2025-12-14T16:32:08.309Z",
+        "updatedAt": "2025-12-14T16:32:08.309Z"
+      },
+      {
+        "id": "d5872c55-a7ab-49c1-ab90-e42b0dec7033",
+        "identifier": "ECM-31",
+        "title": "🔒 Phase 2 - Bezpieczeństwo i GDPR",
+        "description": "Cookie consent, polityka prywatności, eksport/usuwanie danych użytkownika, audit logging",
+        "priority": 1,
+        "state": {
+          "name": "Backlog",
+          "type": "backlog"
+        },
+        "assignee": null,
+        "labels": {
+          "nodes": []
+        },
+        "createdAt": "2025-12-14T16:32:07.624Z",
+        "updatedAt": "2025-12-14T16:32:07.624Z"
+      },
+      {
+        "id": "7a871426-e48f-43c2-830f-c86554c19c5a",
+        "identifier": "ECM-30",
+        "title": "♿ Phase 2 - Accessibility (WCAG 2.1 AA)",
+        "description": "Pełna zgodność z WCAG: ARIA labels, keyboard navigation, screen reader support, kontrast kolorów",
+        "priority": 1,
+        "state": {
+          "name": "Backlog",
+          "type": "backlog"
+        },
+        "assignee": null,
+        "labels": {
+          "nodes": []
+        },
+        "createdAt": "2025-12-14T16:32:06.977Z",
+        "updatedAt": "2025-12-14T16:32:06.977Z"
+      },
+      {
+        "id": "5dc75c0b-8aa9-4c9c-b4bf-51e57c1423b2",
+        "identifier": "ECM-29",
+        "title": "📱 Phase 2 - Optymalizacja mobilna",
+        "description": "Ulepszenia UX na mobile: swipe w galerii, bottom sheet dla filtrów, touch gestures",
+        "priority": 2,
+        "state": {
+          "name": "Backlog",
+          "type": "backlog"
+        },
+        "assignee": null,
+        "labels": {
+          "nodes": []
+        },
+        "createdAt": "2025-12-14T16:32:06.265Z",
+        "updatedAt": "2025-12-14T16:32:06.265Z"
+      },
+      {
+        "id": "bed08775-83c9-436a-81c0-928b3809d8b0",
+        "identifier": "ECM-28",
+        "title": "🔍 Phase 2 - Zaawansowane wyszukiwanie",
+        "description": "Filtry dodatkowe: balkon, winda, parking, ogród, geolokalizacja 'Near me', sortowanie",
+        "priority": 2,
+        "state": {
+          "name": "Backlog",
+          "type": "backlog"
+        },
+        "assignee": null,
+        "labels": {
+          "nodes": []
+        },
+        "createdAt": "2025-12-14T16:32:05.621Z",
+        "updatedAt": "2025-12-14T16:32:05.621Z"
+      },
+      {
+        "id": "d4f00c78-0d03-4965-81e3-a9d093208ae4",
+        "identifier": "ECM-27",
+        "title": "🌐 Phase 2 - Integracja z portalami (Otodom, OLX)",
+        "description": "Automatyczna synchronizacja ofert z zewnętrznymi portalami nieruchomości",
+        "priority": 3,
+        "state": {
+          "name": "Backlog",
+          "type": "backlog"
+        },
+        "assignee": null,
+        "labels": {
+          "nodes": []
+        },
+        "createdAt": "2025-12-14T16:32:05.005Z",
+        "updatedAt": "2025-12-14T16:32:05.005Z"
+      },
+      {
+        "id": "5d9c0eec-1563-444b-833c-c322928ddb67",
+        "identifier": "ECM-26",
+        "title": "📈 Phase 2 - Analytics i statystyki",
+        "description": "Dashboard z metrykami: wyświetlenia, leady, konwersje, popularne wyszukiwania, integracja z GA4",
+        "priority": 2,
+        "state": {
+          "name": "Backlog",
+          "type": "backlog"
+        },
+        "assignee": null,
+        "labels": {
+          "nodes": []
+        },
+        "createdAt": "2025-12-14T16:32:04.391Z",
+        "updatedAt": "2025-12-14T16:32:04.391Z"
+      },
+      {
+        "id": "923f2f99-50b3-48d9-916e-adfa455391df",
+        "identifier": "ECM-25",
+        "title": "⭐ Phase 2 - Opinie i recenzje klientów",
+        "description": "System recenzji dla agentów/agencji, moderacja przez admina, wyświetlanie na stronie głównej",
+        "priority": 3,
+        "state": {
+          "name": "Backlog",
+          "type": "backlog"
+        },
+        "assignee": null,
+        "labels": {
+          "nodes": []
+        },
+        "createdAt": "2025-12-14T16:32:03.757Z",
+        "updatedAt": "2025-12-14T16:32:03.757Z"
+      },
+      {
+        "id": "e5b41b6b-60e6-4be0-98d0-3ccf62e96d37",
+        "identifier": "ECM-24",
+        "title": "📰 Phase 2 - Blog/poradnik",
+        "description": "Sekcja bloga z artykułami, kategoriami, wyszukiwaniem, powiązanymi artykułami",
+        "priority": 3,
+        "state": {
+          "name": "Backlog",
+          "type": "backlog"
+        },
+        "assignee": null,
+        "labels": {
+          "nodes": []
+        },
+        "createdAt": "2025-12-14T16:32:03.111Z",
+        "updatedAt": "2025-12-14T16:32:03.111Z"
+      },
+      {
+        "id": "dd1e88a3-8df1-49bf-995d-088d898cacc5",
+        "identifier": "ECM-23",
+        "title": "📝 Phase 2 - Formularz wyceny nieruchomości",
+        "description": "Formularz do bezpłatnej wyceny online, zapisywanie ValuationRequest, przypisywanie do agentów",
+        "priority": 2,
+        "state": {
+          "name": "Backlog",
+          "type": "backlog"
+        },
+        "assignee": null,
+        "labels": {
+          "nodes": []
+        },
+        "createdAt": "2025-12-14T16:32:01.703Z",
+        "updatedAt": "2025-12-14T16:32:01.703Z"
+      },
+      {
+        "id": "0b7f4ea8-ba11-4a59-a263-47767d462b23",
+        "identifier": "ECM-22",
+        "title": "📧 Phase 2 - Powiadomienia email",
+        "description": "Integracja z SendGrid/Mailchimp, wysyłanie powiadomień o nowych leadach, potwierdzenia formularzy",
+        "priority": 1,
+        "state": {
+          "name": "Backlog",
+          "type": "backlog"
+        },
+        "assignee": null,
+        "labels": {
+          "nodes": []
+        },
+        "createdAt": "2025-12-14T16:32:01.055Z",
+        "updatedAt": "2025-12-14T16:32:01.055Z"
+      },
+      {
+        "id": "8dabd618-a228-43d5-aee5-5df8aa9a85a5",
+        "identifier": "ECM-21",
+        "title": "📊 Phase 2 - Panel zarządzania leadami",
+        "description": "Panel admin do zarządzania leadami: filtrowanie, przypisywanie do agentów, zmiana statusu, eksport do CRM",
+        "priority": 1,
+        "state": {
+          "name": "Backlog",
+          "type": "backlog"
+        },
+        "assignee": null,
+        "labels": {
+          "nodes": []
+        },
+        "createdAt": "2025-12-14T16:32:00.392Z",
+        "updatedAt": "2025-12-14T16:32:00.392Z"
+      },
+      {
+        "id": "9e974bba-4e81-4484-bffe-d79a7994f4ce",
+        "identifier": "ECM-20",
+        "title": "💬 Phase 2 - Live chat",
+        "description": "Widget live chat z agentami lub supportem, historia wiadomości",
+        "priority": 3,
+        "state": {
+          "name": "Backlog",
+          "type": "backlog"
+        },
+        "assignee": null,
+        "labels": {
+          "nodes": []
+        },
+        "createdAt": "2025-12-14T16:31:59.758Z",
+        "updatedAt": "2025-12-14T16:31:59.758Z"
+      },
+      {
+        "id": "1f71aeda-5c1f-4aad-931f-a89de4d3dc94",
+        "identifier": "ECM-19",
+        "title": "📅 Phase 2 - Rezerwacja wizyt online",
+        "description": "System rezerwacji wizyt z agentami, integracja z kalendarzem (Calendly lub własny system)",
+        "priority": 2,
+        "state": {
+          "name": "Backlog",
+          "type": "backlog"
+        },
+        "assignee": null,
+        "labels": {
+          "nodes": []
+        },
+        "createdAt": "2025-12-14T16:31:59.101Z",
+        "updatedAt": "2025-12-14T16:31:59.101Z"
+      },
+      {
+        "id": "18f864e5-e96f-4a76-8d17-c1b2d6ff79dc",
+        "identifier": "ECM-18",
+        "title": "👤 Phase 2 - Profile agentów",
+        "description": "Strony profilowe agentów z zdjęciem, bio, specjalizacją, portfolio sprzedanych nieruchomości",
+        "priority": 2,
+        "state": {
+          "name": "Backlog",
+          "type": "backlog"
+        },
+        "assignee": null,
+        "labels": {
+          "nodes": []
+        },
+        "createdAt": "2025-12-14T16:31:58.287Z",
+        "updatedAt": "2025-12-14T16:31:58.287Z"
+      },
+      {
+        "id": "4027da82-bce6-4939-b604-db6cc69741f0",
+        "identifier": "ECM-17",
+        "title": "⚖️ Phase 2 - Porównywanie ofert",
+        "description": "Funkcjonalność porównywania 3+ ofert side-by-side z kluczowymi parametrami",
+        "priority": 3,
+        "state": {
+          "name": "Backlog",
+          "type": "backlog"
+        },
+        "assignee": null,
+        "labels": {
+          "nodes": []
+        },
+        "createdAt": "2025-12-14T16:31:57.643Z",
+        "updatedAt": "2025-12-14T16:31:57.643Z"
+      },
+      {
+        "id": "f79cc0d7-8497-4d8b-8c42-ea726db7c0d9",
+        "identifier": "ECM-16",
+        "title": "💰 Phase 2 - Kalkulator kredytu hipotecznego",
+        "description": "Kalkulator do obliczania rat kredytu, integracja z ofertami banków (opcjonalnie)",
+        "priority": 2,
+        "state": {
+          "name": "Backlog",
+          "type": "backlog"
+        },
+        "assignee": null,
+        "labels": {
+          "nodes": []
+        },
+        "createdAt": "2025-12-14T16:31:57.009Z",
+        "updatedAt": "2025-12-14T16:31:57.009Z"
+      },
+      {
+        "id": "07c0e55c-018f-4d33-81b8-395e328cbb51",
+        "identifier": "ECM-15",
+        "title": "📄 Phase 2 - Plany mieszkania i dokumenty",
+        "description": "Upload i wyświetlanie planów mieszkania, dokumentów PDF (do pobrania), tracking pobrań",
+        "priority": 2,
+        "state": {
+          "name": "Backlog",
+          "type": "backlog"
+        },
+        "assignee": null,
+        "labels": {
+          "nodes": []
+        },
+        "createdAt": "2025-12-14T16:31:56.377Z",
+        "updatedAt": "2025-12-14T16:31:56.377Z"
+      },
+      {
+        "id": "f89ef0da-d629-4b9d-8921-412ec4e382d1",
+        "identifier": "ECM-14",
+        "title": "🏠 Phase 2 - Wirtualne wycieczki 360°",
+        "description": "Integracja z systemem wirtualnych wycieczek, wyświetlanie na stronie szczegółów oferty",
+        "priority": 3,
+        "state": {
+          "name": "Backlog",
+          "type": "backlog"
+        },
+        "assignee": null,
+        "labels": {
+          "nodes": []
+        },
+        "createdAt": "2025-12-14T16:31:55.729Z",
+        "updatedAt": "2025-12-14T16:31:55.729Z"
+      },
+      {
+        "id": "a785262e-2762-4182-833c-ac87ae2709c2",
+        "identifier": "ECM-13",
+        "title": "📸 Phase 2 - Upload i zarządzanie zdjęciami",
+        "description": "Integracja z Cloudinary, upload wielu zdjęć, optymalizacja, lightbox gallery, oznaczenie zdjęcia głównego",
+        "priority": 1,
+        "state": {
+          "name": "Backlog",
+          "type": "backlog"
+        },
+        "assignee": null,
+        "labels": {
+          "nodes": []
+        },
+        "createdAt": "2025-12-14T16:31:55.090Z",
+        "updatedAt": "2025-12-14T16:31:55.090Z"
+      },
+      {
+        "id": "8e2f6c84-11c7-4876-805e-02ad7cce28ed",
+        "identifier": "ECM-12",
+        "title": "🗺️ Phase 2 - Integracja Google Maps",
+        "description": "Dodanie interaktywnej mapy z pinami ofert, clustering, wyszukiwanie w promieniu, nearby amenities",
+        "priority": 1,
+        "state": {
+          "name": "Backlog",
+          "type": "backlog"
+        },
+        "assignee": null,
+        "labels": {
+          "nodes": []
+        },
+        "createdAt": "2025-12-14T16:31:54.449Z",
+        "updatedAt": "2025-12-14T16:31:54.449Z"
+      },
+      {
+        "id": "2706e581-f7f6-4eab-bff4-e054b21836e2",
+        "identifier": "ECM-11",
+        "title": "🔔 Phase 2 - Zapisane wyszukiwania i powiadomienia",
+        "description": "Zapisywanie kryteriów wyszukiwania i wysyłanie emaili z nowymi ofertami pasującymi do zapisanych wyszukiwań",
+        "priority": 2,
+        "state": {
+          "name": "Backlog",
+          "type": "backlog"
+        },
+        "assignee": null,
+        "labels": {
+          "nodes": []
+        },
+        "createdAt": "2025-12-14T16:31:53.821Z",
+        "updatedAt": "2025-12-14T16:31:53.821Z"
+      },
+      {
+        "id": "6ad5c942-2b41-47d5-82e7-f75eae0994bd",
+        "identifier": "ECM-10",
+        "title": "⭐ Phase 2 - Ulubione oferty",
+        "description": "Funkcjonalność zapisywania ofert do ulubionych dla zalogowanych użytkowników",
+        "priority": 2,
+        "state": {
+          "name": "Backlog",
+          "type": "backlog"
+        },
+        "assignee": null,
+        "labels": {
+          "nodes": []
+        },
+        "createdAt": "2025-12-14T16:31:53.171Z",
+        "updatedAt": "2025-12-14T16:31:53.171Z"
+      },
+      {
+        "id": "feb76cae-6da8-41e9-89a8-ce6ebbacf685",
+        "identifier": "ECM-9",
+        "title": "🔐 Phase 2 - Ochrona API routes",
+        "description": "Dodanie middleware do ochrony API routes - sprawdzanie autoryzacji dla operacji admin/agent",
+        "priority": 1,
+        "state": {
+          "name": "Backlog",
+          "type": "backlog"
+        },
+        "assignee": null,
+        "labels": {
+          "nodes": []
+        },
+        "createdAt": "2025-12-14T16:31:52.528Z",
+        "updatedAt": "2025-12-14T16:31:52.528Z"
+      },
+      {
+        "id": "531fba68-a1db-4871-8554-0bcd47f29588",
+        "identifier": "ECM-8",
+        "title": "🔐 Phase 2 - Uwierzytelnianie użytkowników",
+        "description": "Implementacja NextAuth.js z obsługą logowania/rejestracji, sesji, ról (USER, AGENT, ADMIN)",
+        "priority": 1,
+        "state": {
+          "name": "Backlog",
+          "type": "backlog"
+        },
+        "assignee": null,
+        "labels": {
+          "nodes": []
+        },
+        "createdAt": "2025-12-14T16:31:51.851Z",
+        "updatedAt": "2025-12-14T16:31:51.851Z"
+      }
+    ]
+  }
+}

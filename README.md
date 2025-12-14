@@ -1,36 +1,119 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# New Domiz - Platforma nieruchomości
 
-## Getting Started
+Platforma internetowa dla agencji nieruchomości w Polsce, umożliwiająca przeglądanie, wyszukiwanie i zarządzanie ofertami nieruchomości.
 
-First, run the development server:
+## Technologie
+
+- **Next.js 14** (App Router) - Framework React
+- **TypeScript** - Typowanie statyczne
+- **Tailwind CSS** - Stylowanie
+- **Prisma** - ORM dla PostgreSQL
+- **PostgreSQL** - Baza danych
+- **NextAuth.js** - Uwierzytelnianie
+
+## Funkcjonalności MVP (Phase 1)
+
+### Dla użytkowników:
+- ✅ Przeglądanie ofert nieruchomości
+- ✅ Wyszukiwanie z filtrami (lokalizacja, cena, powierzchnia, liczba pokoi, typ)
+- ✅ Szczegółowe strony ofert z galerią zdjęć
+- ✅ Formularz kontaktowy dla każdej oferty
+- ✅ Responsywny design
+
+### Dla administratorów:
+- ✅ Panel administracyjny
+- ✅ CRUD operacje na ofertach
+- ✅ Zarządzanie statusami ofert (Szkic, Opublikowane, Sprzedane)
+
+## Instalacja
+
+1. **Sklonuj repozytorium i zainstaluj zależności:**
+
+```bash
+npm install
+```
+
+2. **Skonfiguruj bazę danych:**
+
+Skonfiguruj zmienną środowiskową `DATABASE_URL` w pliku `.env`:
+
+```env
+DATABASE_URL="postgresql://user:password@localhost:5432/newdomiz?schema=public"
+```
+
+3. **Uruchom migracje Prisma:**
+
+```bash
+npx prisma migrate dev
+```
+
+4. **Wygeneruj klienta Prisma:**
+
+```bash
+npx prisma generate
+```
+
+5. **Uruchom serwer deweloperski:**
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Aplikacja będzie dostępna pod adresem [http://localhost:3000](http://localhost:3000)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Struktura projektu
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+/app
+  /api          # API routes
+  /oferty       # Strony ofert
+  /admin        # Panel administracyjny
+/components
+  /ui           # Komponenty UI (Button, Input, Card)
+  /layout       # Komponenty layoutu (Header, Footer)
+  /properties   # Komponenty związane z nieruchomościami
+  /forms        # Formularze
+/lib            # Narzędzia i utilities
+/prisma         # Schemat bazy danych
+```
 
-## Learn More
+## Baza danych
 
-To learn more about Next.js, take a look at the following resources:
+Projekt używa Prisma jako ORM. Schemat bazy danych znajduje się w `prisma/schema.prisma`.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Główne modele:
+- `User` - Użytkownicy (użytkownicy, agenci, administratorzy)
+- `Property` - Nieruchomości
+- `Image` - Zdjęcia nieruchomości
+- `Lead` - Zapytania od klientów
+- `Favorite` - Ulubione oferty
+- `SavedSearch` - Zapisane wyszukiwania
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## API Endpoints
 
-## Deploy on Vercel
+### Properties
+- `GET /api/properties` - Lista ofert z filtrami
+- `GET /api/properties/[id]` - Szczegóły oferty
+- `POST /api/properties` - Utworzenie oferty (admin)
+- `PUT /api/properties/[id]` - Aktualizacja oferty (admin)
+- `DELETE /api/properties/[id]` - Usunięcie oferty (admin)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Leads
+- `POST /api/leads` - Utworzenie zapytania
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Następne kroki (Phase 2+)
+
+- [ ] Uwierzytelnianie użytkowników (NextAuth.js)
+- [ ] Ulubione oferty dla zalogowanych użytkowników
+- [ ] Zapisane wyszukiwania i powiadomienia email
+- [ ] Integracja z Google Maps
+- [ ] Wirtualne wycieczki 360°
+- [ ] Kalkulator kredytu hipotecznego
+- [ ] Porównywanie ofert
+- [ ] Blog/poradnik
+- [ ] Profil agenta
+- [ ] Integracja z zewnętrznymi portalami (Otodom, OLX)
+
+## Licencja
+
+Projekt prywatny - New Domiz

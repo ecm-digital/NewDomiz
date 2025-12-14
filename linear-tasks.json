@@ -1,0 +1,285 @@
+{
+  "tasks": [
+    {
+      "title": "✅ Phase 1 MVP - Konfiguracja projektu",
+      "description": "Zainicjalizowano projekt Next.js 14 z TypeScript, Tailwind CSS, Prisma i wszystkimi zależnościami",
+      "status": "Done",
+      "priority": "High",
+      "labels": ["Phase 1", "Setup", "MVP"]
+    },
+    {
+      "title": "✅ Phase 1 MVP - Schemat bazy danych",
+      "description": "Utworzono pełny schemat Prisma z modelami: User, Property, Image, Lead, Favorite, SavedSearch, Agent, VirtualTour, Document, ValuationRequest",
+      "status": "Done",
+      "priority": "High",
+      "labels": ["Phase 1", "Database", "MVP"]
+    },
+    {
+      "title": "✅ Phase 1 MVP - System designu (Style Guide)",
+      "description": "Skonfigurowano Tailwind CSS z custom design tokens zgodnie z wytycznymi z Miro (kolory, typografia, spacing, border radius)",
+      "status": "Done",
+      "priority": "High",
+      "labels": ["Phase 1", "Design System", "MVP"]
+    },
+    {
+      "title": "✅ Phase 1 MVP - Komponenty UI",
+      "description": "Utworzono komponenty: Button, Input, Card, Header, Footer, PropertyCard",
+      "status": "Done",
+      "priority": "High",
+      "labels": ["Phase 1", "Components", "MVP"]
+    },
+    {
+      "title": "✅ Phase 1 MVP - Strona główna",
+      "description": "Zaimplementowano stronę główną z sekcjami: hero search, wyróżnione oferty, kategorie, statystyki, CTA",
+      "status": "Done",
+      "priority": "High",
+      "labels": ["Phase 1", "Frontend", "MVP"]
+    },
+    {
+      "title": "✅ Phase 1 MVP - Lista ofert",
+      "description": "Strona /oferty z filtrowaniem po lokalizacji, cenie, powierzchni, liczbie pokoi, typie nieruchomości",
+      "status": "Done",
+      "priority": "High",
+      "labels": ["Phase 1", "Frontend", "MVP"]
+    },
+    {
+      "title": "✅ Phase 1 MVP - Szczegóły oferty",
+      "description": "Strona /oferty/[id] z galerią zdjęć, parametrami technicznymi, lokalizacją, formularzem kontaktowym",
+      "status": "Done",
+      "priority": "High",
+      "labels": ["Phase 1", "Frontend", "MVP"]
+    },
+    {
+      "title": "✅ Phase 1 MVP - API Routes",
+      "description": "Utworzono API endpoints: GET/POST /api/properties, GET/PUT/DELETE /api/properties/[id], POST /api/leads",
+      "status": "Done",
+      "priority": "High",
+      "labels": ["Phase 1", "Backend", "API", "MVP"]
+    },
+    {
+      "title": "✅ Phase 1 MVP - Panel administracyjny",
+      "description": "Podstawowy panel /admin do zarządzania ofertami (CRUD operacje)",
+      "status": "Done",
+      "priority": "High",
+      "labels": ["Phase 1", "Admin", "MVP"]
+    },
+    {
+      "title": "✅ Phase 1 MVP - Formularze lead generation",
+      "description": "Formularz kontaktowy dla ofert (PropertyInquiryForm) z walidacją i obsługą błędów",
+      "status": "Done",
+      "priority": "High",
+      "labels": ["Phase 1", "Forms", "MVP"]
+    },
+    {
+      "title": "🔐 Phase 2 - Uwierzytelnianie użytkowników",
+      "description": "Implementacja NextAuth.js z obsługą logowania/rejestracji, sesji, ról (USER, AGENT, ADMIN)",
+      "status": "Todo",
+      "priority": "High",
+      "labels": ["Phase 2", "Authentication", "Security"]
+    },
+    {
+      "title": "🔐 Phase 2 - Ochrona API routes",
+      "description": "Dodanie middleware do ochrony API routes - sprawdzanie autoryzacji dla operacji admin/agent",
+      "status": "Todo",
+      "priority": "High",
+      "labels": ["Phase 2", "Security", "API"]
+    },
+    {
+      "title": "⭐ Phase 2 - Ulubione oferty",
+      "description": "Funkcjonalność zapisywania ofert do ulubionych dla zalogowanych użytkowników",
+      "status": "Todo",
+      "priority": "Medium",
+      "labels": ["Phase 2", "User Features", "Favorites"]
+    },
+    {
+      "title": "🔔 Phase 2 - Zapisane wyszukiwania i powiadomienia",
+      "description": "Zapisywanie kryteriów wyszukiwania i wysyłanie emaili z nowymi ofertami pasującymi do zapisanych wyszukiwań",
+      "status": "Todo",
+      "priority": "Medium",
+      "labels": ["Phase 2", "User Features", "Notifications", "Email"]
+    },
+    {
+      "title": "🗺️ Phase 2 - Integracja Google Maps",
+      "description": "Dodanie interaktywnej mapy z pinami ofert, clustering, wyszukiwanie w promieniu, nearby amenities",
+      "status": "Todo",
+      "priority": "High",
+      "labels": ["Phase 2", "Maps", "Integration"]
+    },
+    {
+      "title": "📸 Phase 2 - Upload i zarządzanie zdjęciami",
+      "description": "Integracja z Cloudinary, upload wielu zdjęć, optymalizacja, lightbox gallery, oznaczenie zdjęcia głównego",
+      "status": "Todo",
+      "priority": "High",
+      "labels": ["Phase 2", "Media", "Cloudinary"]
+    },
+    {
+      "title": "🏠 Phase 2 - Wirtualne wycieczki 360°",
+      "description": "Integracja z systemem wirtualnych wycieczek, wyświetlanie na stronie szczegółów oferty",
+      "status": "Todo",
+      "priority": "Low",
+      "labels": ["Phase 2", "Virtual Tours", "Media"]
+    },
+    {
+      "title": "📄 Phase 2 - Plany mieszkania i dokumenty",
+      "description": "Upload i wyświetlanie planów mieszkania, dokumentów PDF (do pobrania), tracking pobrań",
+      "status": "Todo",
+      "priority": "Medium",
+      "labels": ["Phase 2", "Documents", "Media"]
+    },
+    {
+      "title": "💰 Phase 2 - Kalkulator kredytu hipotecznego",
+      "description": "Kalkulator do obliczania rat kredytu, integracja z ofertami banków (opcjonalnie)",
+      "status": "Todo",
+      "priority": "Medium",
+      "labels": ["Phase 2", "Calculator", "Tools"]
+    },
+    {
+      "title": "⚖️ Phase 2 - Porównywanie ofert",
+      "description": "Funkcjonalność porównywania 3+ ofert side-by-side z kluczowymi parametrami",
+      "status": "Todo",
+      "priority": "Low",
+      "labels": ["Phase 2", "User Features", "Comparison"]
+    },
+    {
+      "title": "👤 Phase 2 - Profile agentów",
+      "description": "Strony profilowe agentów z zdjęciem, bio, specjalizacją, portfolio sprzedanych nieruchomości",
+      "status": "Todo",
+      "priority": "Medium",
+      "labels": ["Phase 2", "Agents", "Profiles"]
+    },
+    {
+      "title": "📅 Phase 2 - Rezerwacja wizyt online",
+      "description": "System rezerwacji wizyt z agentami, integracja z kalendarzem (Calendly lub własny system)",
+      "status": "Todo",
+      "priority": "Medium",
+      "labels": ["Phase 2", "Appointments", "Calendar"]
+    },
+    {
+      "title": "💬 Phase 2 - Live chat",
+      "description": "Widget live chat z agentami lub supportem, historia wiadomości",
+      "status": "Todo",
+      "priority": "Low",
+      "labels": ["Phase 2", "Chat", "Communication"]
+    },
+    {
+      "title": "📊 Phase 2 - Panel zarządzania leadami",
+      "description": "Panel admin do zarządzania leadami: filtrowanie, przypisywanie do agentów, zmiana statusu, eksport do CRM",
+      "status": "Todo",
+      "priority": "High",
+      "labels": ["Phase 2", "Admin", "Leads", "CRM"]
+    },
+    {
+      "title": "📧 Phase 2 - Powiadomienia email",
+      "description": "Integracja z SendGrid/Mailchimp, wysyłanie powiadomień o nowych leadach, potwierdzenia formularzy",
+      "status": "Todo",
+      "priority": "High",
+      "labels": ["Phase 2", "Email", "Notifications"]
+    },
+    {
+      "title": "📝 Phase 2 - Formularz wyceny nieruchomości",
+      "description": "Formularz do bezpłatnej wyceny online, zapisywanie ValuationRequest, przypisywanie do agentów",
+      "status": "Todo",
+      "priority": "Medium",
+      "labels": ["Phase 2", "Forms", "Valuation"]
+    },
+    {
+      "title": "📰 Phase 2 - Blog/poradnik",
+      "description": "Sekcja bloga z artykułami, kategoriami, wyszukiwaniem, powiązanymi artykułami",
+      "status": "Todo",
+      "priority": "Low",
+      "labels": ["Phase 2", "Content", "Blog", "CMS"]
+    },
+    {
+      "title": "⭐ Phase 2 - Opinie i recenzje klientów",
+      "description": "System recenzji dla agentów/agencji, moderacja przez admina, wyświetlanie na stronie głównej",
+      "status": "Todo",
+      "priority": "Low",
+      "labels": ["Phase 2", "Reviews", "Social Proof"]
+    },
+    {
+      "title": "📈 Phase 2 - Analytics i statystyki",
+      "description": "Dashboard z metrykami: wyświetlenia, leady, konwersje, popularne wyszukiwania, integracja z GA4",
+      "status": "Todo",
+      "priority": "Medium",
+      "labels": ["Phase 2", "Analytics", "Admin"]
+    },
+    {
+      "title": "🌐 Phase 2 - Integracja z portalami (Otodom, OLX)",
+      "description": "Automatyczna synchronizacja ofert z zewnętrznymi portalami nieruchomości",
+      "status": "Todo",
+      "priority": "Low",
+      "labels": ["Phase 2", "Integration", "Syndication"]
+    },
+    {
+      "title": "🔍 Phase 2 - Zaawansowane wyszukiwanie",
+      "description": "Filtry dodatkowe: balkon, winda, parking, ogród, geolokalizacja 'Near me', sortowanie",
+      "status": "Todo",
+      "priority": "Medium",
+      "labels": ["Phase 2", "Search", "Filters"]
+    },
+    {
+      "title": "📱 Phase 2 - Optymalizacja mobilna",
+      "description": "Ulepszenia UX na mobile: swipe w galerii, bottom sheet dla filtrów, touch gestures",
+      "status": "Todo",
+      "priority": "Medium",
+      "labels": ["Phase 2", "Mobile", "UX"]
+    },
+    {
+      "title": "♿ Phase 2 - Accessibility (WCAG 2.1 AA)",
+      "description": "Pełna zgodność z WCAG: ARIA labels, keyboard navigation, screen reader support, kontrast kolorów",
+      "status": "Todo",
+      "priority": "High",
+      "labels": ["Phase 2", "Accessibility", "WCAG"]
+    },
+    {
+      "title": "🔒 Phase 2 - Bezpieczeństwo i GDPR",
+      "description": "Cookie consent, polityka prywatności, eksport/usuwanie danych użytkownika, audit logging",
+      "status": "Todo",
+      "priority": "High",
+      "labels": ["Phase 2", "Security", "GDPR", "Compliance"]
+    },
+    {
+      "title": "⚡ Phase 2 - Optymalizacja wydajności",
+      "description": "Redis caching, lazy loading, code splitting, image optimization, CDN, database query optimization",
+      "status": "Todo",
+      "priority": "Medium",
+      "labels": ["Phase 2", "Performance", "Optimization"]
+    },
+    {
+      "title": "🧪 Phase 2 - Testy",
+      "description": "Unit tests (Jest), integration tests, E2E tests (Playwright) dla krytycznych scenariuszy",
+      "status": "Todo",
+      "priority": "Medium",
+      "labels": ["Phase 2", "Testing", "Quality"]
+    },
+    {
+      "title": "🐛 Bugfix - Obsługa błędów bazy danych",
+      "description": "Dodanie proper error handling gdy baza danych nie jest dostępna, graceful degradation",
+      "status": "Todo",
+      "priority": "High",
+      "labels": ["Bugfix", "Error Handling"]
+    },
+    {
+      "title": "🐛 Bugfix - Walidacja formularzy",
+      "description": "Dodanie walidacji po stronie serwera dla wszystkich formularzy (Zod schemas)",
+      "status": "Todo",
+      "priority": "High",
+      "labels": ["Bugfix", "Validation", "Forms"]
+    },
+    {
+      "title": "🔧 Improvement - Seed data",
+      "description": "Utworzenie skryptu seed do wypełnienia bazy przykładowymi danymi (użytkownicy, oferty, agenci)",
+      "status": "Todo",
+      "priority": "Low",
+      "labels": ["Improvement", "Development"]
+    },
+    {
+      "title": "🔧 Improvement - Environment variables validation",
+      "description": "Dodanie walidacji zmiennych środowiskowych przy starcie aplikacji",
+      "status": "Todo",
+      "priority": "Medium",
+      "labels": ["Improvement", "Configuration"]
+    }
+  ]
+}
+

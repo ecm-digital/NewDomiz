@@ -1,4 +1,5 @@
 import { PropertyCard } from '@/components/properties/PropertyCard'
+import { PropertyFilters } from '@/components/properties/PropertyFilters'
 import { prisma } from '@/lib/prisma'
 import { PropertyType, TransactionType } from '@prisma/client'
 
@@ -87,6 +88,9 @@ export default async function PropertiesPage({
 }) {
   const properties = await getProperties(searchParams)
 
+  // Zlicz aktywne filtry
+  const activeFiltersCount = Object.keys(searchParams).length
+
   return (
     <div className="container mx-auto px-4 py-8">
       <div className="mb-8">
@@ -94,9 +98,13 @@ export default async function PropertiesPage({
           Lista ofert
         </h1>
         <p className="text-gray-600">
-          Znaleziono {properties.length} {properties.length === 1 ? 'ofertę' : 'ofert'}
+          Znaleziono {properties.length} {properties.length === 1 ? 'ofertę' : properties.length < 5 ? 'oferty' : 'ofert'}
+          {activeFiltersCount > 0 && ` (${activeFiltersCount} ${activeFiltersCount === 1 ? 'filtr' : 'filtry'})`}
         </p>
       </div>
+
+      {/* Komponent filtrów */}
+      <PropertyFilters />
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {properties.length > 0 ? (
@@ -117,10 +125,18 @@ export default async function PropertiesPage({
           ))
         ) : (
           <div className="col-span-3 text-center py-12">
+            <div className="mb-4">
+              <svg className="w-16 h-16 mx-auto text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
             <p className="text-gray-500 text-lg mb-4">
               Nie znaleziono ofert spełniających kryteria wyszukiwania.
             </p>
-            <a href="/oferty" className="text-[#00429d] hover:underline">
+            <p className="text-gray-400 text-sm mb-6">
+              Spróbuj zmienić lub usunąć niektóre filtry
+            </p>
+            <a href="/oferty" className="inline-block bg-[#00429d] hover:bg-[#003080] text-white font-semibold py-3 px-6 rounded-lg transition-colors duration-200">
               Zobacz wszystkie oferty
             </a>
           </div>

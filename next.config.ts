@@ -11,16 +11,8 @@ const nextConfig: NextConfig = {
   },
   // Transpile Prisma generated files
   transpilePackages: ['@prisma/client'],
-  webpack: (config, { isServer }) => {
-    if (isServer) {
-      // Ensure Prisma client files are handled correctly
-      config.externals = config.externals || []
-      config.externals.push({
-        '@prisma/client': 'commonjs @prisma/client',
-      })
-    }
-    return config
-  },
+  // Add empty turbopack config to silence the warning
+  turbopack: {},
 };
 
 export default nextConfig;

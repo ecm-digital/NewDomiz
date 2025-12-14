@@ -10,6 +10,8 @@ export function PropertySearchForm() {
     location: 'Warszawa',
     propertyType: 'all',
     priceRange: 'any',
+    areaRange: 'any',
+    rooms: 'any',
   })
 
   const handleSubmit = (e: React.FormEvent) => {
@@ -36,6 +38,21 @@ export function PropertySearchForm() {
         if (max) params.set('priceMax', max.replace(/\s/g, ''))
       }
     }
+
+    if (formData.areaRange && formData.areaRange !== 'any') {
+      if (formData.areaRange.startsWith('150')) {
+        // "Powyżej 150 m²"
+        params.set('areaMin', '150')
+      } else {
+        const [min, max] = formData.areaRange.split('-').map(v => v.trim())
+        if (min) params.set('areaMin', min)
+        if (max) params.set('areaMax', max)
+      }
+    }
+
+    if (formData.rooms && formData.rooms !== 'any') {
+      params.set('rooms', formData.rooms)
+    }
     
     // Navigate to properties page with search params
     router.push(`/oferty?${params.toString()}`)
@@ -43,7 +60,7 @@ export function PropertySearchForm() {
 
   return (
     <form onSubmit={handleSubmit} className="bg-white rounded-2xl p-6 md:p-8 shadow-2xl">
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6 mb-6">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6 mb-6">
         <div className="space-y-2">
           <label htmlFor="location" className="block text-sm font-medium text-gray-700 mb-2">
             Lokalizacja
@@ -96,6 +113,42 @@ export function PropertySearchForm() {
             <option value="300000 - 500000">300 000 - 500 000 zł</option>
             <option value="500000 - 800000">500 000 - 800 000 zł</option>
             <option value="800000">Powyżej 800 000 zł</option>
+          </select>
+        </div>
+        <div className="space-y-2">
+          <label htmlFor="areaRange" className="block text-sm font-medium text-gray-700 mb-2">
+            Powierzchnia
+          </label>
+          <select
+            id="areaRange"
+            value={formData.areaRange || 'any'}
+            onChange={(e) => setFormData({ ...formData, areaRange: e.target.value })}
+            className="w-full h-14 px-4 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#00429d] focus:border-transparent text-gray-900 bg-white text-base appearance-none cursor-pointer"
+          >
+            <option value="any">Dowolna</option>
+            <option value="0 - 50">Do 50 m²</option>
+            <option value="50 - 75">50 - 75 m²</option>
+            <option value="75 - 100">75 - 100 m²</option>
+            <option value="100 - 150">100 - 150 m²</option>
+            <option value="150">Powyżej 150 m²</option>
+          </select>
+        </div>
+        <div className="space-y-2">
+          <label htmlFor="rooms" className="block text-sm font-medium text-gray-700 mb-2">
+            Liczba pokoi
+          </label>
+          <select
+            id="rooms"
+            value={formData.rooms || 'any'}
+            onChange={(e) => setFormData({ ...formData, rooms: e.target.value })}
+            className="w-full h-14 px-4 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#00429d] focus:border-transparent text-gray-900 bg-white text-base appearance-none cursor-pointer"
+          >
+            <option value="any">Dowolna</option>
+            <option value="1">1 pokój</option>
+            <option value="2">2 pokoje</option>
+            <option value="3">3 pokoje</option>
+            <option value="4">4 pokoje</option>
+            <option value="5">5+ pokoi</option>
           </select>
         </div>
       </div>
